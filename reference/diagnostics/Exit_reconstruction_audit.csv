@@ -1,0 +1,208 @@
+﻿care_domain,provider,category,panel_unit_id,month,affected_hospital,raw_cumulative,analytical_cumulative,previous_observed_month,previous_observed_raw_cumulative,raw_previous_calendar_month_cumulative,next_observed_month,next_observed_raw_cumulative,original_monthly_exits,strict_monthly_exits,discrepant_cumulative,status,strict_issue
+Outpatient consultations,Hospital Clínic de Barcelona,Al·lèrgia,201,2022-05,True,0,0.0,,,,2022-06,44,0.0,,False,Reconstructed in original only,previous month absent
+Outpatient consultations,Hospital Dos de Maig,Resta especialitats,399,2024-08,False,5715,5715.0,2024-07,5832,5832,2024-09,6337,,,False,Missing in both,negative difference
+Outpatient consultations,Hospital Sant Rafael,Resta especialitats,499,2024-08,False,8239,8239.0,2024-07,9069,9069,2024-09,9000,,,False,Missing in both,negative difference
+Outpatient consultations,Hospital Universitari Sagrat Cor,Resta especialitats,599,2024-08,False,13356,13356.0,2024-07,15721,15721,2024-09,14511,,,False,Missing in both,negative difference
+Outpatient consultations,Hospital del Mar - H. de l'Esperança,Resta especialitats,899,2024-08,False,7843,7843.0,2024-07,8789,8789,2024-09,8805,,,False,Missing in both,negative difference
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2021-02,False,1,1.0,,,,2021-03,1,1.0,,False,Reconstructed in original only,previous month absent
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2022-02,False,--,,2021-12,4,,2022-03,1,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2022-03,False,1,1.0,2022-02,--,--,2022-04,1,0.0,,False,Reconstructed in original only,previous cumulative missing
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2024-02,False,--,,2024-01,0,0,2024-04,'--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2024-04,False,'--,,2024-02,--,,2024-05,'--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2024-05,False,'--,,2024-04,'--,'--,2024-06,2,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Dos de Maig,Ecografia ginecològica,304,2024-06,False,2,2.0,2024-05,'--,'--,2024-07,2,,,False,Missing in both,previous cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ecografia ginecològica,404,2023-07,False,--,5.0,2022-12,16,,2023-08,5,5.0,,True,Reconstructed in original only,current cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ecografia ginecològica,404,2023-08,False,5,5.0,2023-07,--,--,2023-09,5,0.0,,False,Reconstructed in original only,previous cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ecografia ginecològica,404,2024-02,False,--,,2023-12,5,,2024-03,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ecografia ginecològica,404,2024-03,False,--,,2024-02,--,--,2024-04,'--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ecografia ginecològica,404,2024-04,False,'--,,2024-03,--,--,2024-05,2,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ecografia ginecològica,404,2024-05,False,2,2.0,2024-04,'--,'--,2024-06,2,,,False,Missing in both,previous cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ergometria,408,2022-01,False,--,2.0,2021-12,19,19,2022-02,2,2.0,,True,Reconstructed in original only,current cumulative missing
+Diagnostic tests,Hospital Sant Rafael,Ergometria,408,2022-02,False,2,2.0,2022-01,--,--,2022-03,2,0.0,,False,Reconstructed in original only,previous cumulative missing
+Diagnostic tests,Hospital Universitari Sagrat Cor,Ecografia ginecològica,504,2021-02,False,1,1.0,,,,2021-03,1,1.0,,False,Reconstructed in original only,previous month absent
+Diagnostic tests,Hospital Universitari Sagrat Cor,Ecografia ginecològica,504,2023-06,False,--,1.0,2022-12,1,,2023-07,1,0.0,,True,Reconstructed in original only,current cumulative missing
+Diagnostic tests,Hospital Universitari Sagrat Cor,Ecografia ginecològica,504,2023-07,False,1,1.0,2023-06,--,--,2023-08,1,0.0,,False,Reconstructed in original only,previous cumulative missing
+Diagnostic tests,Hospital Universitari Sagrat Cor,Ecografia ginecològica,504,2024-06,False,'--,,2023-12,2,,2024-07,1,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari Sagrat Cor,Ecografia ginecològica,504,2024-07,False,1,1.0,2024-06,'--,'--,2024-08,1,,,False,Missing in both,previous cumulative missing
+Diagnostic tests,Hospital Universitari Sagrat Cor,Polisomnografia,511,2021-01,False,--,,,,,2021-02,12,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari Sagrat Cor,Polisomnografia,511,2021-02,False,12,12.0,2021-01,--,--,2021-03,59,12.0,,False,Reconstructed in original only,previous cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-01,False,--,,,,,2021-02,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-02,False,--,,2021-01,--,--,2021-03,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-03,False,--,,2021-02,--,--,2021-04,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-04,False,--,,2021-03,--,--,2021-05,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-05,False,--,,2021-04,--,--,2021-06,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-06,False,--,,2021-05,--,--,2021-07,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-07,False,--,,2021-06,--,--,2021-08,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-08,False,--,,2021-07,--,--,2021-09,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-09,False,--,,2021-08,--,--,2021-10,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-10,False,--,,2021-09,--,--,2021-11,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-11,False,--,,2021-10,--,--,2021-12,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2021-12,False,--,,2021-11,--,--,2022-01,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2022-01,False,--,,2021-12,--,--,2022-02,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Polisomnografia,611,2022-02,False,--,,2022-01,--,--,,,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-01,False,--,,,,,2021-02,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-02,False,--,,2021-01,--,--,2021-03,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-03,False,--,,2021-02,--,--,2021-04,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-04,False,--,,2021-03,--,--,2021-05,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-05,False,--,,2021-04,--,--,2021-06,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-06,False,--,,2021-05,--,--,2021-07,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2021-07,False,--,,2021-06,--,--,2024-04,'--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2024-04,False,'--,,2021-07,--,,2024-11,'--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2024-11,False,'--,,2024-04,'--,,2024-12,'--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital Universitari de la Vall d'Hebron,Ressonància magnètica,612,2024-12,False,'--,,2024-11,'--,'--,,,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Ecografia abdominal,803,2021-12,False,49,49.0,,,,2022-01,13,49.0,,False,Reconstructed in original only,previous month absent
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Ecografia urològica,805,2021-12,False,32,32.0,,,,2022-01,14,32.0,,False,Reconstructed in original only,previous month absent
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Mamografia,810,2021-12,False,66,66.0,,,,2022-01,26,66.0,,False,Reconstructed in original only,previous month absent
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Polisomnografia,811,2022-04,False,--,,,,,2022-05,--,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Polisomnografia,811,2022-05,False,--,,2022-04,--,--,2022-06,33,,,False,Missing in both,current cumulative missing
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Polisomnografia,811,2022-06,False,33,33.0,2022-05,--,--,2022-07,33,33.0,,False,Reconstructed in original only,previous cumulative missing
+Diagnostic tests,Hospital del Mar - H. de l'Esperança,Tomografia computada (TC),813,2021-12,False,158,158.0,,,,2022-01,70,111.0,,False,Reconstructed in original only,previous month absent
+Diagnostic tests,Institut Diagnòstic Imatge Manso,Ressonància magnètica,1012,2024-11,False,13,13.0,,,,2024-12,208,,,False,Missing in both,previous month absent
+Diagnostic tests,Institut Diagnòstic Imatge Manso,Tomografia computada (TC),1013,2024-11,False,30,30.0,,,,2024-12,227,,,False,Missing in both,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Pat. intervert. radicular hèrnia discal,100050,2021-08,False,0,0.0,,,,2021-09,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Pat. intervert. radicular hèrnia discal,100050,2022-02,False,1,1.0,2021-12,1,,2022-03,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Excisió lesió parts toves aparell locom.,100054,2021-07,False,0,0.0,,,,2021-08,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Excisió lesió parts toves aparell locom.,100054,2023-10,False,0,0.0,2021-12,1,,,,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Altres operacions Sis. nerviós perifèric,100059,2021-07,False,1,1.0,,,,2021-08,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Operacions sistema endocrí,100060,2021-03,False,1,1.0,,,,2021-04,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Operacions hematològiques,100072,2022-04,False,0,0.0,2021-12,6,,2022-05,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Altres procediments diagnòstics,100084,2024-08,False,0,0.0,2023-12,2,,2024-09,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Neo. maligna d'altres òrgans digestius,101015,2024-11,False,0,0.0,,,,2024-12,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Neo malignes hemat. i del sist. limfàtic,101028,2022-02,False,0,0.0,2021-12,11,,2022-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Neo malignes hemat. i del sist. limfàtic,101028,2024-02,False,1,1.0,2023-12,7,,2024-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Neoplàsia maligna altres localitzacions,101029,2021-02,False,0,0.0,,,,2021-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Fundació Puigvert - IUNA,Neoplàsia maligna altres localitzacions,101029,2024-02,False,0,0.0,2023-12,3,,2024-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Patologia estructural del cor,200088,2021-03,True,17,17.0,,,,2021-04,17,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Neoplàsia maligna d'òrgans toràcics,201017,2021-07,True,1,1.0,,,,2021-08,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Neoplàsia maligna d'òrgans toràcics,201017,2022-02,True,0,0.0,2021-12,3,,2022-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Neoplàsia maligna d'os,201020,2021-02,True,0,0.0,,,,2021-03,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Neoplàsia maligna d'os,201020,2022-04,True,0,0.0,2021-12,9,,2022-05,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Neoplàsia maligna d'os,201020,2024-02,True,2,2.0,2023-12,4,,2024-03,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Clínic de Barcelona,Neoplàsia maligna de teixit connectiu,201021,2022-10,True,1,1.0,,,,2022-11,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Histerectomia,300042,2022-06,False,0,0.0,,,,2022-07,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Dos de Maig,Histerectomia,300042,2024-03,False,0,0.0,2022-12,2,,2024-04,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Procediments per incontinència urinària,300057,2022-06,False,0,0.0,,,,2022-07,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions musculatura ocular i globus,300064,2023-03,False,0,0.0,2022-12,4,,2023-04,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions musculatura ocular i globus,300064,2024-10,False,0,0.0,2023-12,7,,2024-11,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Altres operacions d'orella,300066,2022-03,False,0,0.0,2021-12,2,,2022-04,0,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Dos de Maig,Altres operacions d'orella,300066,2023-06,False,0,0.0,2022-12,1,,2023-07,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Altres operacions d'orella,300066,2023-10,False,1,1.0,2023-07,0,,2023-11,1,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Altres operacions d'orella,300066,2024-05,False,0,0.0,2023-12,1,,2024-06,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions hematològiques,300072,2021-04,False,1,1.0,,,,2021-05,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions hematològiques,300072,2022-05,False,0,0.0,2021-12,4,,2022-06,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions hematològiques,300072,2023-05,False,1,1.0,2022-12,1,,2023-06,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions hematològiques,300072,2024-09,False,0,0.0,2023-12,2,,2024-10,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions òrgans sexuals femenins,300078,2022-06,False,0,0.0,,,,2022-07,5,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Operacions de mama,300079,2024-02,False,0,0.0,,,,2024-03,4,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Alt. op. d'estructures articulars,300081,2023-04,False,0,0.0,2021-12,2,,2023-05,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Altres procediments diagnòstics,300084,2022-05,False,0,0.0,,,,2022-06,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Dos de Maig,Proced. trastorns conducció cardíaca,300085,2023-04,False,0,0.0,,,,2023-05,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Dos de Maig,Neoplàsia maligna de recte i d'anus,301012,2021-09,False,1,1.0,,,,2021-10,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Dos de Maig,Neoplàsia maligna altres localitzacions,301029,2023-05,False,0,0.0,,,,2023-06,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Cirurgia instrumentada del raquis,400051,2024-02,False,1,1.0,2021-12,5,,2024-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Operacions Sistema nerviós central,400058,2023-05,False,1,1.0,2022-12,6,,2023-06,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres op. nas i sins paranasals,400067,2022-02,False,1,1.0,2021-12,4,,2022-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres op. nas i sins paranasals,400067,2023-04,False,2,2.0,2022-12,3,,2023-05,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres operacions ORL,400068,2022-02,False,1,1.0,2021-12,10,,2022-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres operacions ORL,400068,2023-03,False,0,0.0,2022-12,4,,2023-04,4,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Cirurgia toràcica,400070,2024-10,False,0,0.0,,,,2024-11,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Cirurgia vascular,400071,2021-06,False,1,1.0,,,,2021-07,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Cirurgia vascular,400071,2022-04,False,0,0.0,2022-01,0,,2022-05,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Cirurgia vascular,400071,2024-09,False,1,1.0,2023-12,1,,2024-10,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Operacions hematològiques,400072,2021-05,False,0,0.0,,,,2021-06,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Operacions hematològiques,400072,2022-04,False,1,1.0,2021-12,1,,2022-05,1,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Op. tub digestiu inferior i altres,400074,2021-06,False,0,0.0,,,,2021-07,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Op. tub digestiu inferior i altres,400074,2024-04,False,0,0.0,2023-12,4,,2024-05,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Operacions òrgans sexuals femenins,400078,2023-03,False,0,0.0,,,,,,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres procediments diagnòstics,400084,2021-07,False,0,0.0,,,,2021-08,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres procediments diagnòstics,400084,2022-08,False,0,0.0,2021-10,0,,2022-09,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Altres procediments diagnòstics,400084,2023-02,False,1,1.0,2022-12,1,,2023-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Neoplàsia maligna de còlon,401011,2022-02,False,1,1.0,2021-12,8,,2022-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Neoplàsia maligna de còlon,401011,2023-02,False,0,0.0,2022-12,5,,2023-03,3,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Neoplàsia maligna de còlon,401011,2024-06,False,1,1.0,2023-12,8,,2024-07,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Sant Rafael,Neoplàsia maligna de recte i d'anus,401012,2021-04,False,0,0.0,,,,2021-05,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Sant Rafael,Neo. maligna de ronyó i vies urinàries,401022,2024-03,False,1,1.0,,,,2024-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Histerectomia,500042,2024-03,False,3,3.0,2023-12,11,,2024-04,12,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Procediments per incontinència urinària,500057,2021-07,False,0,0.0,,,,2021-08,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Procediments per incontinència urinària,500057,2023-07,False,0,0.0,2022-12,1,,2023-08,5,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Operacions musculatura ocular i globus,500064,2021-11,False,1,1.0,,,,2021-12,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Operacions musculatura ocular i globus,500064,2022-03,False,1,1.0,2021-12,1,,2022-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Operacions musculatura ocular i globus,500064,2023-02,False,0,0.0,2022-12,3,,2023-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Altres op. nas i sins paranasals,500067,2024-03,False,0,0.0,2023-12,30,,2024-04,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Cirurgia toràcica,500070,2022-02,False,0,0.0,2021-12,6,,2022-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Cirurgia toràcica,500070,2023-05,False,1,1.0,2022-12,3,,2023-06,4,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Operacions de tub digestiu superior,500073,2023-02,False,0,0.0,2022-12,11,,2023-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Op. fetge, pàncrees i vies biliars",500075,2021-12,False,0,0.0,,,,2022-01,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Op. fetge, pàncrees i vies biliars",500075,2024-02,False,1,1.0,2022-12,3,,2024-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Altres procediments diagnòstics,500084,2023-10,False,2,2.0,2022-12,13,,2023-11,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de cap i de coll,501008,2022-04,False,0,0.0,2021-12,8,,2022-05,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de cap i de coll,501008,2024-03,False,1,1.0,2023-12,14,,2024-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna d'estòmac,501010,2023-06,False,1,1.0,,,,2023-07,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de còlon,501011,2022-02,False,2,2.0,2021-12,22,,2022-03,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de recte i d'anus,501012,2021-11,False,1,1.0,,,,2021-12,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de recte i d'anus,501012,2022-04,False,1,1.0,2021-12,1,,2022-05,1,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de recte i d'anus,501012,2023-04,False,0,0.0,2022-12,2,,2023-05,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neo. maligna d'altres òrgans digestius,501015,2021-12,False,1,1.0,,,,2023-12,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neo. maligna d'altres òrgans digestius,501015,2023-12,False,0,0.0,2021-12,1,,2024-01,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Neo maligna de tràquea, bronquis i pulmó",501016,2021-05,False,1,1.0,,,,2021-06,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Neo maligna de tràquea, bronquis i pulmó",501016,2022-02,False,1,1.0,2021-12,3,,2022-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna d'òrgans toràcics,501017,2023-10,False,1,1.0,,,,2023-11,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de pell,501019,2022-02,False,0,0.0,2021-12,69,,2022-03,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna d'os,501020,2021-02,False,1,1.0,,,,2021-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna d'os,501020,2023-02,False,1,1.0,2021-12,2,,2023-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de teixit connectiu,501021,2021-12,False,0,0.0,,,,2022-01,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neo. maligna de ronyó i vies urinàries,501022,2021-04,False,1,1.0,,,,2021-05,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neo. maligna de ronyó i vies urinàries,501022,2023-10,False,0,0.0,2021-12,2,,2023-11,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de pròstata,501024,2021-05,False,1,1.0,,,,2021-06,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna de pròstata,501024,2022-09,False,0,0.0,2021-12,2,,2022-10,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Neo. maligna de matriu, ovaris i annexos",501025,2021-04,False,0,0.0,,,,2021-05,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Neo. maligna de matriu, ovaris i annexos",501025,2023-03,False,1,1.0,2022-12,1,,2023-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,"Neo. maligna de matriu, ovaris i annexos",501025,2024-07,False,1,1.0,2023-12,1,,2024-08,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna altres òrgans genitals,501026,2021-05,False,1,1.0,2021-02,0,,2021-06,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna altres òrgans genitals,501026,2022-11,False,0,0.0,2021-12,5,,2022-12,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna altres òrgans genitals,501026,2023-05,False,1,1.0,2022-12,1,,2023-06,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neo. maligna del sistema nerviós central,501027,2021-05,False,0,0.0,,,,2021-06,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neo malignes hemat. i del sist. limfàtic,501028,2021-04,False,1,1.0,,,,2021-05,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna altres localitzacions,501029,2021-03,False,1,1.0,,,,2021-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari Sagrat Cor,Neoplàsia maligna altres localitzacions,501029,2022-02,False,2,2.0,2021-12,2,,2022-03,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Cirurgia valvular percutània,600086,2023-05,False,2,2.0,2022-12,5,,2023-06,3,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Cirurgia valvular percutània,600086,2024-02,False,0,0.0,2023-12,5,,2024-03,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Patologia estructural del cor,600088,2021-03,False,1,1.0,,,,2021-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neo. maligna d'altres òrgans digestius,601015,2022-04,False,0,0.0,2022-01,0,,2022-05,3,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neoplàsia maligna d'òrgans toràcics,601017,2024-04,False,0,0.0,2023-12,7,,2024-05,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neoplàsia maligna d'os,601020,2021-02,False,2,2.0,,,,2021-03,4,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neoplàsia maligna de teixit connectiu,601021,2021-03,False,0,0.0,,,,2021-04,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neoplàsia maligna de teixit connectiu,601021,2023-02,False,3,3.0,2022-12,11,,2023-03,3,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neoplàsia maligna de teixit connectiu,601021,2024-03,False,1,1.0,2023-12,11,,2024-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital Universitari de la Vall d'Hebron,Neo malignes hemat. i del sist. limfàtic,601028,2023-02,False,1,1.0,2022-12,12,,2023-03,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Cirurgia valvular percutània,700086,2021-02,False,7,3.0,2021-01,1,1,2021-03,4,2.0,6.0,True,Different nonmissing estimates,Original cumulative correction; both estimates available
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Cirurgia valvular percutània,700086,2021-03,False,4,4.0,2021-02,7,7,2021-04,5,1.0,,False,Reconstructed in original only,negative difference
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Cirurgia valvular percutània,700086,2024-09,False,0,0.0,2023-12,9,,2024-10,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Patologia estructural del cor,700088,2021-03,False,13,13.0,,,,2021-04,13,,,False,Missing in both,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neoplàsia maligna d'estòmac,701010,2022-02,False,1,1.0,2021-12,11,,2022-03,2,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo. maligna d'altres òrgans digestius,701015,2021-08,False,0,0.0,,,,2021-09,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo. maligna d'altres òrgans digestius,701015,2022-02,False,0,0.0,2021-12,1,,2022-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo. maligna d'altres òrgans digestius,701015,2023-03,False,0,0.0,2022-12,2,,2023-04,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo. maligna d'altres òrgans digestius,701015,2024-07,False,0,0.0,2023-12,3,,2024-08,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neoplàsia maligna d'òrgans toràcics,701017,2021-02,False,0,0.0,,,,2021-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neoplàsia maligna d'os,701020,2023-02,False,0,0.0,2022-12,20,,2023-03,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neoplàsia maligna d'os,701020,2024-02,False,2,2.0,2023-12,11,,2024-03,4,,,False,Missing in both,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neoplàsia maligna altres òrgans genitals,701026,2021-02,False,0,0.0,,,,2021-03,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo. maligna del sistema nerviós central,701027,2022-02,False,1,1.0,2021-12,19,,2022-03,5,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo malignes hemat. i del sist. limfàtic,701028,2021-03,False,1,1.0,,,,2021-04,2,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital de la Santa Creu i Sant Pau,Neo malignes hemat. i del sist. limfàtic,701028,2023-02,False,1,1.0,2022-12,9,,2023-03,1,1.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Cirurgia cardíaca,800065,2021-04,False,0,0.0,,,,2021-05,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Cirurgia cardíaca,800065,2024-12,False,0,0.0,2022-02,0,,,,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna d'estòmac,801010,2021-03,False,0,0.0,,,,2021-04,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna de pàncrees,801014,2023-02,False,1,1.0,2022-12,15,,2023-03,2,,,False,Missing in both,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna d'òrgans toràcics,801017,2021-02,False,0,0.0,,,,2021-03,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna de mama,801018,2022-03,False,1,1.0,2021-12,82,,2022-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna de mama,801018,2023-02,False,0,0.0,2022-12,2,,2023-03,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna d'os,801020,2022-03,False,0,0.0,,,,2022-04,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna d'os,801020,2023-10,False,0,0.0,2022-12,1,,2023-11,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna d'os,801020,2024-08,False,0,0.0,2023-12,1,,2024-09,0,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna de teixit connectiu,801021,2021-05,False,1,1.0,,,,2021-06,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna de teixit connectiu,801021,2022-11,False,0,0.0,2021-12,1,,2022-12,1,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna de teixit connectiu,801021,2023-03,False,0,0.0,2022-12,1,,2023-04,1,,,False,Missing in both,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna altres òrgans genitals,801026,2022-02,False,1,1.0,2021-12,15,,2022-03,2,0.0,,False,Reconstructed in original only,previous month absent
+Elective surgery,Hospital del Mar - H. de l'Esperança,Neoplàsia maligna altres localitzacions,801029,2022-02,False,1,1.0,2021-12,13,,2022-03,1,1.0,,False,Reconstructed in original only,previous month absent

@@ -1,0 +1,6 @@
+panel_id,Hosp_ID,Trend,source_file,source_row,prepared,published,domain,variable
+404,4,31,diagnostiques-2023-07.xlsx,176,5.0,,diagnostic,Baixes
+408,4,13,diagnostiques-2022-01.xlsx,633,2.0,,diagnostic,Baixes
+504,5,30,diagnostiques-2023-06.xlsx,179,1.0,,diagnostic,Baixes
+709,7,19,diagnostiques-2022-07.xlsx,716,26.0,2464.0,diagnostic,Temps
+700086,7,2,quirurgiques-2021-02.xlsx,3669,3.0,7.0,surgical,Baixes
